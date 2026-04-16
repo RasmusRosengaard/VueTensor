@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir C:/Users/rasmu/Dev/VueTensor)",
+      "Bash(npm --version)",
+      "Bash(export PATH=\"$PATH:/c/Program Files/nodejs:/c/Users/rasmu/AppData/Roaming/npm\")",
+      "Bash(export PATH=\"$PATH:/c/Program Files/nodejs\")",
+      "Bash(export PATH=\"/c/Program Files/nodejs:$PATH\")",
+      "Bash(export PATH=\"/c/Program Files/nodejs:/c/Users/rasmu/AppData/Roaming/npm:$PATH\")",
+      "Bash(npm.cmd --version)",
+      "Bash(npm.cmd create *)",
+      "Bash(npm.cmd install *)",
+      "Bash(npm.cmd run *)",
+      "Bash(curl -s http://localhost:5173/)",
+      "Bash(node -e \"require\\('fs'\\).copyFileSync\\('kc_house_data.csv', 'public/kc_house_data.csv'\\); console.log\\('done'\\)\")",
+      "Bash(node -e \"const fs=require\\('fs'\\); fs.mkdirSync\\('public',{recursive:true}\\); fs.copyFileSync\\('kc_house_data.csv','public/kc_house_data.csv'\\); console.log\\('done'\\)\")"
+    ]
+  }
+}
